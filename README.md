@@ -40,9 +40,9 @@ in five (Champions) produces more than two-thirds of revenue, while one in
 three customers (At Risk) has already stopped buying. Protecting Champions and
 winning back At Risk customers matters far more than chasing new ones.
 
-![Share of customers vs share of revenue by segment](images/segment_share.png)
+![Share of customers vs share of revenue by segment](images/segment_share.svg)
 
-![Churn rate by segment](images/churn_by_segment.png)
+![Churn rate by segment](images/churn_by_segment.svg)
 
 ---
 
